@@ -1,0 +1,31 @@
+{
+  "apps": [
+    {
+      "id": "bufflosystem",
+      "name": "BuffloSystem",
+      "kind": "desktop",
+      "latest": "v6",
+      "zip_prefix": "bufflosystem",
+      "github": "",
+      "site": "",
+      "links": [],
+      "alarm_seen_version": "",
+      "last_run_method": "",
+      "design": "Existing design/menus/features kept; pastel/caramel progress status window added.",
+      "features": [
+        "Progress status window for long work: task, current item, real %/bar/done-total or indeterminate (no fake %), completion + failure notifications"
+      ],
+      "memo": "BuffloSystem v6: progress status window + completion/failure notifications. v5 do not build. PC build/run not yet confirmed.",
+      "versions": [
+        {
+          "version": "v6",
+          "date": "2026-12-23",
+          "status": "최신",
+          "blocked": false,
+          "memo": "",
+          "note": "v6: progress status window (task/current item/real % or indeterminate, done/total) + completion/failure notifications for long work; preview/confirm and design unchanged. v5 do not build. PC build/run not yet confirmed."
+        }
+      ]
+    }
+  ]
+}
